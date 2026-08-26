@@ -1,1 +1,1 @@
-# DSA-C-Practice
+# Blank repository
